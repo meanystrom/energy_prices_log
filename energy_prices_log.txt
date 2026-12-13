@@ -1,0 +1,610 @@
+Jan 1976. gas is 0.605 dollars per gallon, oil is 11.16 dollars per barrel, and the CPI is 55.6
+Feb 1976. gas is 0.600 dollars per gallon, oil is 12.03 dollars per barrel, and the CPI is 55.8
+Mar 1976. gas is 0.594 dollars per gallon, oil is 12.10 dollars per barrel, and the CPI is 55.9
+Apr 1976. gas is 0.592 dollars per gallon, oil is 12.17 dollars per barrel, and the CPI is 56.1
+May 1976. gas is 0.600 dollars per gallon, oil is 12.17 dollars per barrel, and the CPI is 56.5
+Jun 1976. gas is 0.616 dollars per gallon, oil is 12.17 dollars per barrel, and the CPI is 56.8
+Jul 1976. gas is 0.623 dollars per gallon, oil is 12.17 dollars per barrel, and the CPI is 57.1
+Aug 1976. gas is 0.628 dollars per gallon, oil is 12.17 dollars per barrel, and the CPI is 57.4
+Sep 1976. gas is 0.630 dollars per gallon, oil is 13.90 dollars per barrel, and the CPI is 57.6
+Oct 1976. gas is 0.629 dollars per gallon, oil is 13.90 dollars per barrel, and the CPI is 57.9
+Nov 1976. gas is 0.629 dollars per gallon, oil is 13.90 dollars per barrel, and the CPI is 58.0
+Dec 1976. gas is 0.626 dollars per gallon, oil is 13.90 dollars per barrel, and the CPI is 58.2
+Jan 1977. gas is 0.627 dollars per gallon, oil is 13.90 dollars per barrel, and the CPI is 58.5
+Feb 1977. gas is 0.637 dollars per gallon, oil is 13.90 dollars per barrel, and the CPI is 59.1
+Mar 1977. gas is 0.643 dollars per gallon, oil is 13.90 dollars per barrel, and the CPI is 59.5
+Apr 1977. gas is 0.651 dollars per gallon, oil is 13.90 dollars per barrel, and the CPI is 60.0
+May 1977. gas is 0.659 dollars per gallon, oil is 13.90 dollars per barrel, and the CPI is 60.3
+Jun 1977. gas is 0.665 dollars per gallon, oil is 13.90 dollars per barrel, and the CPI is 60.7
+Jul 1977. gas is 0.667 dollars per gallon, oil is 13.90 dollars per barrel, and the CPI is 61.0
+Aug 1977. gas is 0.667 dollars per gallon, oil is 14.85 dollars per barrel, and the CPI is 61.2
+Sep 1977. gas is 0.666 dollars per gallon, oil is 14.85 dollars per barrel, and the CPI is 61.4
+Oct 1977. gas is 0.665 dollars per gallon, oil is 14.85 dollars per barrel, and the CPI is 61.6
+Nov 1977. gas is 0.664 dollars per gallon, oil is 14.85 dollars per barrel, and the CPI is 61.9
+Dec 1977. gas is 0.665 dollars per gallon, oil is 14.85 dollars per barrel, and the CPI is 62.1
+Jan 1978. gas is 0.648 dollars per gallon, oil is 14.85 dollars per barrel, and the CPI is 62.5
+Feb 1978. gas is 0.647 dollars per gallon, oil is 14.85 dollars per barrel, and the CPI is 62.9
+Mar 1978. gas is 0.647 dollars per gallon, oil is 14.85 dollars per barrel, and the CPI is 63.4
+Apr 1978. gas is 0.649 dollars per gallon, oil is 14.85 dollars per barrel, and the CPI is 63.9
+May 1978. gas is 0.655 dollars per gallon, oil is 14.85 dollars per barrel, and the CPI is 64.5
+Jun 1978. gas is 0.663 dollars per gallon, oil is 14.85 dollars per barrel, and the CPI is 65.2
+Jul 1978. gas is 0.674 dollars per gallon, oil is 14.85 dollars per barrel, and the CPI is 65.7
+Aug 1978. gas is 0.682 dollars per gallon, oil is 14.85 dollars per barrel, and the CPI is 66.0
+Sep 1978. gas is 0.688 dollars per gallon, oil is 14.85 dollars per barrel, and the CPI is 66.5
+Oct 1978. gas is 0.690 dollars per gallon, oil is 14.85 dollars per barrel, and the CPI is 67.1
+Nov 1978. gas is 0.695 dollars per gallon, oil is 14.85 dollars per barrel, and the CPI is 67.4
+Dec 1978. gas is 0.705 dollars per gallon, oil is 14.85 dollars per barrel, and the CPI is 67.7
+Jan 1979. gas is 0.716 dollars per gallon, oil is 14.85 dollars per barrel, and the CPI is 68.3
+Feb 1979. gas is 0.730 dollars per gallon, oil is 15.85 dollars per barrel, and the CPI is 69.1
+Mar 1979. gas is 0.755 dollars per gallon, oil is 15.85 dollars per barrel, and the CPI is 69.8
+Apr 1979. gas is 0.802 dollars per gallon, oil is 15.85 dollars per barrel, and the CPI is 70.6
+May 1979. gas is 0.844 dollars per gallon, oil is 18.10 dollars per barrel, and the CPI is 71.5
+Jun 1979. gas is 0.901 dollars per gallon, oil is 19.10 dollars per barrel, and the CPI is 72.3
+Jul 1979. gas is 0.949 dollars per gallon, oil is 21.75 dollars per barrel, and the CPI is 73.1
+Aug 1979. gas is 0.988 dollars per gallon, oil is 26.50 dollars per barrel, and the CPI is 73.8
+Sep 1979. gas is 1.020 dollars per gallon, oil is 28.50 dollars per barrel, and the CPI is 74.6
+Oct 1979. gas is 1.028 dollars per gallon, oil is 29.00 dollars per barrel, and the CPI is 75.2
+Nov 1979. gas is 1.041 dollars per gallon, oil is 31.00 dollars per barrel, and the CPI is 75.9
+Dec 1979. gas is 1.065 dollars per gallon, oil is 32.50 dollars per barrel, and the CPI is 76.7
+Jan 1980. gas is 1.131 dollars per gallon, oil is 32.50 dollars per barrel, and the CPI is 77.8
+Feb 1980. gas is 1.207 dollars per gallon, oil is 37.00 dollars per barrel, and the CPI is 78.9
+Mar 1980. gas is 1.252 dollars per gallon, oil is 38.00 dollars per barrel, and the CPI is 80.1
+Apr 1980. gas is 1.264 dollars per gallon, oil is 39.50 dollars per barrel, and the CPI is 81.0
+May 1980. gas is 1.266 dollars per gallon, oil is 39.50 dollars per barrel, and the CPI is 81.8
+Jun 1980. gas is 1.269 dollars per gallon, oil is 39.50 dollars per barrel, and the CPI is 82.7
+Jul 1980. gas is 1.271 dollars per gallon, oil is 39.50 dollars per barrel, and the CPI is 82.7
+Aug 1980. gas is 1.267 dollars per gallon, oil is 38.00 dollars per barrel, and the CPI is 83.3
+Sep 1980. gas is 1.257 dollars per gallon, oil is 36.00 dollars per barrel, and the CPI is 84.0
+Oct 1980. gas is 1.250 dollars per gallon, oil is 36.00 dollars per barrel, and the CPI is 84.8
+Nov 1980. gas is 1.250 dollars per gallon, oil is 36.00 dollars per barrel, and the CPI is 85.5
+Dec 1980. gas is 1.258 dollars per gallon, oil is 37.00 dollars per barrel, and the CPI is 86.3
+Jan 1981. gas is 1.298 dollars per gallon, oil is 38.00 dollars per barrel, and the CPI is 87.0
+Feb 1981. gas is 1.382 dollars per gallon, oil is 38.00 dollars per barrel, and the CPI is 87.9
+Mar 1981. gas is 1.417 dollars per gallon, oil is 38.00 dollars per barrel, and the CPI is 88.5
+Apr 1981. gas is 1.412 dollars per gallon, oil is 38.00 dollars per barrel, and the CPI is 89.1
+May 1981. gas is 1.400 dollars per gallon, oil is 38.00 dollars per barrel, and the CPI is 89.8
+Jun 1981. gas is 1.391 dollars per gallon, oil is 36.00 dollars per barrel, and the CPI is 90.6
+Jul 1981. gas is 1.382 dollars per gallon, oil is 36.00 dollars per barrel, and the CPI is 91.6
+Aug 1981. gas is 1.376 dollars per gallon, oil is 36.00 dollars per barrel, and the CPI is 92.3
+Sep 1981. gas is 1.376 dollars per gallon, oil is 36.00 dollars per barrel, and the CPI is 93.2
+Oct 1981. gas is 1.371 dollars per gallon, oil is 35.00 dollars per barrel, and the CPI is 93.4
+Nov 1981. gas is 1.369 dollars per gallon, oil is 36.00 dollars per barrel, and the CPI is 93.7
+Dec 1981. gas is 1.365 dollars per gallon, oil is 35.00 dollars per barrel, and the CPI is 94.0
+Jan 1982. gas is 1.358 dollars per gallon, oil is 33.85 dollars per barrel, and the CPI is 94.3
+Feb 1982. gas is 1.334 dollars per gallon, oil is 31.56 dollars per barrel, and the CPI is 94.6
+Mar 1982. gas is 1.284 dollars per gallon, oil is 28.48 dollars per barrel, and the CPI is 94.5
+Apr 1982. gas is 1.225 dollars per gallon, oil is 33.45 dollars per barrel, and the CPI is 94.9
+May 1982. gas is 1.237 dollars per gallon, oil is 35.93 dollars per barrel, and the CPI is 95.8
+Jun 1982. gas is 1.309 dollars per gallon, oil is 35.07 dollars per barrel, and the CPI is 97.0
+Jul 1982. gas is 1.331 dollars per gallon, oil is 34.16 dollars per barrel, and the CPI is 97.5
+Aug 1982. gas is 1.323 dollars per gallon, oil is 33.95 dollars per barrel, and the CPI is 97.7
+Sep 1982. gas is 1.307 dollars per gallon, oil is 35.63 dollars per barrel, and the CPI is 97.9
+Oct 1982. gas is 1.295 dollars per gallon, oil is 35.68 dollars per barrel, and the CPI is 98.2
+Nov 1982. gas is 1.283 dollars per gallon, oil is 34.15 dollars per barrel, and the CPI is 98.0
+Dec 1982. gas is 1.260 dollars per gallon, oil is 31.72 dollars per barrel, and the CPI is 97.6
+Jan 1983. gas is 1.230 dollars per gallon, oil is 31.19 dollars per barrel, and the CPI is 97.8
+Feb 1983. gas is 1.187 dollars per gallon, oil is 28.95 dollars per barrel, and the CPI is 97.9
+Mar 1983. gas is 1.152 dollars per gallon, oil is 28.82 dollars per barrel, and the CPI is 97.9
+Apr 1983. gas is 1.215 dollars per gallon, oil is 30.61 dollars per barrel, and the CPI is 98.6
+May 1983. gas is 1.259 dollars per gallon, oil is 30.00 dollars per barrel, and the CPI is 99.2
+Jun 1983. gas is 1.277 dollars per gallon, oil is 31.00 dollars per barrel, and the CPI is 99.5
+Jul 1983. gas is 1.288 dollars per gallon, oil is 31.66 dollars per barrel, and the CPI is 99.9
+Aug 1983. gas is 1.285 dollars per gallon, oil is 31.91 dollars per barrel, and the CPI is 100.2
+Sep 1983. gas is 1.274 dollars per gallon, oil is 31.11 dollars per barrel, and the CPI is 100.7
+Oct 1983. gas is 1.255 dollars per gallon, oil is 30.41 dollars per barrel, and the CPI is 101.0
+Nov 1983. gas is 1.241 dollars per gallon, oil is 29.84 dollars per barrel, and the CPI is 101.2
+Dec 1983. gas is 1.231 dollars per gallon, oil is 29.24 dollars per barrel, and the CPI is 101.3
+Jan 1984. gas is 1.216 dollars per gallon, oil is 29.69 dollars per barrel, and the CPI is 101.9
+Feb 1984. gas is 1.209 dollars per gallon, oil is 30.15 dollars per barrel, and the CPI is 102.4
+Mar 1984. gas is 1.210 dollars per gallon, oil is 30.76 dollars per barrel, and the CPI is 102.6
+Apr 1984. gas is 1.227 dollars per gallon, oil is 30.62 dollars per barrel, and the CPI is 103.1
+May 1984. gas is 1.236 dollars per gallon, oil is 30.52 dollars per barrel, and the CPI is 103.4
+Jun 1984. gas is 1.229 dollars per gallon, oil is 29.97 dollars per barrel, and the CPI is 103.7
+Jul 1984. gas is 1.212 dollars per gallon, oil is 28.75 dollars per barrel, and the CPI is 104.1
+Aug 1984. gas is 1.196 dollars per gallon, oil is 29.25 dollars per barrel, and the CPI is 104.5
+Sep 1984. gas is 1.203 dollars per gallon, oil is 29.31 dollars per barrel, and the CPI is 105.0
+Oct 1984. gas is 1.209 dollars per gallon, oil is 28.77 dollars per barrel, and the CPI is 105.3
+Nov 1984. gas is 1.207 dollars per gallon, oil is 28.10 dollars per barrel, and the CPI is 105.3
+Dec 1984. gas is 1.193 dollars per gallon, oil is 25.43 dollars per barrel, and the CPI is 105.3
+Jan 1985. gas is 1.148 dollars per gallon, oil is 25.64 dollars per barrel, and the CPI is 105.5
+Feb 1985. gas is 1.131 dollars per gallon, oil is 27.27 dollars per barrel, and the CPI is 106.0
+Mar 1985. gas is 1.159 dollars per gallon, oil is 28.24 dollars per barrel, and the CPI is 106.4
+Apr 1985. gas is 1.205 dollars per gallon, oil is 28.81 dollars per barrel, and the CPI is 106.9
+May 1985. gas is 1.231 dollars per gallon, oil is 27.62 dollars per barrel, and the CPI is 107.3
+Jun 1985. gas is 1.241 dollars per gallon, oil is 27.14 dollars per barrel, and the CPI is 107.6
+Jul 1985. gas is 1.242 dollars per gallon, oil is 27.33 dollars per barrel, and the CPI is 107.8
+Aug 1985. gas is 1.229 dollars per gallon, oil is 27.76 dollars per barrel, and the CPI is 108.0
+Sep 1985. gas is 1.216 dollars per gallon, oil is 28.29 dollars per barrel, and the CPI is 108.3
+Oct 1985. gas is 1.204 dollars per gallon, oil is 29.54 dollars per barrel, and the CPI is 108.7
+Nov 1985. gas is 1.207 dollars per gallon, oil is 30.81 dollars per barrel, and the CPI is 109.0
+Dec 1985. gas is 1.208 dollars per gallon, oil is 27.23 dollars per barrel, and the CPI is 109.3
+Jan 1986. gas is 1.194 dollars per gallon, oil is 22.95 dollars per barrel, and the CPI is 109.6
+Feb 1986. gas is 1.120 dollars per gallon, oil is 15.44 dollars per barrel, and the CPI is 109.3
+Mar 1986. gas is 0.981 dollars per gallon, oil is 12.62 dollars per barrel, and the CPI is 108.8
+Apr 1986. gas is 0.888 dollars per gallon, oil is 12.85 dollars per barrel, and the CPI is 108.6
+May 1986. gas is 0.923 dollars per gallon, oil is 15.44 dollars per barrel, and the CPI is 108.9
+Jun 1986. gas is 0.955 dollars per gallon, oil is 13.47 dollars per barrel, and the CPI is 109.5
+Jul 1986. gas is 0.890 dollars per gallon, oil is 11.58 dollars per barrel, and the CPI is 109.5
+Aug 1986. gas is 0.843 dollars per gallon, oil is 15.09 dollars per barrel, and the CPI is 109.7
+Sep 1986. gas is 0.860 dollars per gallon, oil is 14.91 dollars per barrel, and the CPI is 110.2
+Oct 1986. gas is 0.831 dollars per gallon, oil is 14.85 dollars per barrel, and the CPI is 110.3
+Nov 1986. gas is 0.821 dollars per gallon, oil is 15.21 dollars per barrel, and the CPI is 110.4
+Dec 1986. gas is 0.823 dollars per gallon, oil is 16.08 dollars per barrel, and the CPI is 110.5
+Jan 1987. gas is 0.862 dollars per gallon, oil is 18.66 dollars per barrel, and the CPI is 111.2
+Feb 1987. gas is 0.905 dollars per gallon, oil is 17.73 dollars per barrel, and the CPI is 111.6
+Mar 1987. gas is 0.912 dollars per gallon, oil is 18.31 dollars per barrel, and the CPI is 112.1
+Apr 1987. gas is 0.934 dollars per gallon, oil is 18.64 dollars per barrel, and the CPI is 112.7
+May 1987. gas is 0.941 dollars per gallon, oil is 19.42 dollars per barrel, and the CPI is 113.1
+Jun 1987. gas is 0.958 dollars per gallon, oil is 20.03 dollars per barrel, and the CPI is 113.5
+Jul 1987. gas is 0.971 dollars per gallon, oil is 21.36 dollars per barrel, and the CPI is 113.8
+Aug 1987. gas is 0.995 dollars per gallon, oil is 20.27 dollars per barrel, and the CPI is 114.4
+Sep 1987. gas is 0.990 dollars per gallon, oil is 19.53 dollars per barrel, and the CPI is 115.0
+Oct 1987. gas is 0.976 dollars per gallon, oil is 19.85 dollars per barrel, and the CPI is 115.3
+Nov 1987. gas is 0.976 dollars per gallon, oil is 18.92 dollars per barrel, and the CPI is 115.4
+Dec 1987. gas is 0.961 dollars per gallon, oil is 17.24 dollars per barrel, and the CPI is 115.4
+Jan 1988. gas is 0.933 dollars per gallon, oil is 17.16 dollars per barrel, and the CPI is 115.7
+Feb 1988. gas is 0.913 dollars per gallon, oil is 16.77 dollars per barrel, and the CPI is 116.0
+Mar 1988. gas is 0.904 dollars per gallon, oil is 16.22 dollars per barrel, and the CPI is 116.5
+Apr 1988. gas is 0.930 dollars per gallon, oil is 17.88 dollars per barrel, and the CPI is 117.1
+May 1988. gas is 0.955 dollars per gallon, oil is 17.44 dollars per barrel, and the CPI is 117.5
+Jun 1988. gas is 0.955 dollars per gallon, oil is 16.53 dollars per barrel, and the CPI is 118.0
+Jul 1988. gas is 0.967 dollars per gallon, oil is 15.50 dollars per barrel, and the CPI is 118.5
+Aug 1988. gas is 0.987 dollars per gallon, oil is 15.52 dollars per barrel, and the CPI is 119.0
+Sep 1988. gas is 0.974 dollars per gallon, oil is 14.47 dollars per barrel, and the CPI is 119.8
+Oct 1988. gas is 0.957 dollars per gallon, oil is 13.80 dollars per barrel, and the CPI is 120.2
+Nov 1988. gas is 0.949 dollars per gallon, oil is 13.98 dollars per barrel, and the CPI is 120.3
+Dec 1988. gas is 0.930 dollars per gallon, oil is 16.27 dollars per barrel, and the CPI is 120.5
+Jan 1989. gas is 0.918 dollars per gallon, oil is 17.98 dollars per barrel, and the CPI is 121.1
+Feb 1989. gas is 0.926 dollars per gallon, oil is 17.83 dollars per barrel, and the CPI is 121.6
+Mar 1989. gas is 0.940 dollars per gallon, oil is 19.45 dollars per barrel, and the CPI is 122.3
+Apr 1989. gas is 1.065 dollars per gallon, oil is 21.04 dollars per barrel, and the CPI is 123.1
+May 1989. gas is 1.119 dollars per gallon, oil is 20.03 dollars per barrel, and the CPI is 123.8
+Jun 1989. gas is 1.114 dollars per gallon, oil is 20.01 dollars per barrel, and the CPI is 124.1
+Jul 1989. gas is 1.092 dollars per gallon, oil is 19.64 dollars per barrel, and the CPI is 124.4
+Aug 1989. gas is 1.057 dollars per gallon, oil is 18.52 dollars per barrel, and the CPI is 124.6
+Sep 1989. gas is 1.029 dollars per gallon, oil is 19.59 dollars per barrel, and the CPI is 125.0
+Oct 1989. gas is 1.027 dollars per gallon, oil is 20.09 dollars per barrel, and the CPI is 125.6
+Nov 1989. gas is 0.999 dollars per gallon, oil is 19.82 dollars per barrel, and the CPI is 125.9
+Dec 1989. gas is 0.980 dollars per gallon, oil is 21.09 dollars per barrel, and the CPI is 126.1
+Jan 1990. gas is 1.042 dollars per gallon, oil is 22.64 dollars per barrel, and the CPI is 127.4
+Feb 1990. gas is 1.037 dollars per gallon, oil is 22.11 dollars per barrel, and the CPI is 128.0
+Mar 1990. gas is 1.023 dollars per gallon, oil is 20.42 dollars per barrel, and the CPI is 128.7
+Apr 1990. gas is 1.044 dollars per gallon, oil is 18.58 dollars per barrel, and the CPI is 128.9
+May 1990. gas is 1.061 dollars per gallon, oil is 18.24 dollars per barrel, and the CPI is 129.2
+Jun 1990. gas is 1.088 dollars per gallon, oil is 16.87 dollars per barrel, and the CPI is 129.9
+Jul 1990. gas is 1.084 dollars per gallon, oil is 18.64 dollars per barrel, and the CPI is 130.4
+Aug 1990. gas is 1.190 dollars per gallon, oil is 27.17 dollars per barrel, and the CPI is 131.6
+Sep 1990. gas is 1.294 dollars per gallon, oil is 33.69 dollars per barrel, and the CPI is 132.7
+Oct 1990. gas is 1.378 dollars per gallon, oil is 35.92 dollars per barrel, and the CPI is 133.5
+Nov 1990. gas is 1.377 dollars per gallon, oil is 32.30 dollars per barrel, and the CPI is 133.8
+Dec 1990. gas is 1.354 dollars per gallon, oil is 27.34 dollars per barrel, and the CPI is 133.8
+Jan 1991. gas is 1.247 dollars per gallon, oil is 24.96 dollars per barrel, and the CPI is 134.6
+Feb 1991. gas is 1.143 dollars per gallon, oil is 20.52 dollars per barrel, and the CPI is 134.8
+Mar 1991. gas is 1.082 dollars per gallon, oil is 19.86 dollars per barrel, and the CPI is 135.0
+Apr 1991. gas is 1.104 dollars per gallon, oil is 20.82 dollars per barrel, and the CPI is 135.2
+May 1991. gas is 1.156 dollars per gallon, oil is 21.24 dollars per barrel, and the CPI is 135.6
+Jun 1991. gas is 1.160 dollars per gallon, oil is 20.20 dollars per barrel, and the CPI is 136.0
+Jul 1991. gas is 1.127 dollars per gallon, oil is 21.42 dollars per barrel, and the CPI is 136.2
+Aug 1991. gas is 1.140 dollars per gallon, oil is 21.69 dollars per barrel, and the CPI is 136.6
+Sep 1991. gas is 1.143 dollars per gallon, oil is 21.86 dollars per barrel, and the CPI is 137.2
+Oct 1991. gas is 1.122 dollars per gallon, oil is 23.23 dollars per barrel, and the CPI is 137.4
+Nov 1991. gas is 1.134 dollars per gallon, oil is 22.47 dollars per barrel, and the CPI is 137.8
+Dec 1991. gas is 1.123 dollars per gallon, oil is 19.52 dollars per barrel, and the CPI is 137.9
+Jan 1992. gas is 1.073 dollars per gallon, oil is 18.82 dollars per barrel, and the CPI is 138.1
+Feb 1992. gas is 1.054 dollars per gallon, oil is 19.00 dollars per barrel, and the CPI is 138.6
+Mar 1992. gas is 1.058 dollars per gallon, oil is 18.92 dollars per barrel, and the CPI is 139.3
+Apr 1992. gas is 1.079 dollars per gallon, oil is 20.24 dollars per barrel, and the CPI is 139.5
+May 1992. gas is 1.136 dollars per gallon, oil is 20.94 dollars per barrel, and the CPI is 139.7
+Jun 1992. gas is 1.179 dollars per gallon, oil is 22.38 dollars per barrel, and the CPI is 140.2
+Jul 1992. gas is 1.174 dollars per gallon, oil is 21.76 dollars per barrel, and the CPI is 140.5
+Aug 1992. gas is 1.158 dollars per gallon, oil is 21.35 dollars per barrel, and the CPI is 140.9
+Sep 1992. gas is 1.158 dollars per gallon, oil is 21.90 dollars per barrel, and the CPI is 141.3
+Oct 1992. gas is 1.154 dollars per gallon, oil is 21.69 dollars per barrel, and the CPI is 141.8
+Nov 1992. gas is 1.159 dollars per gallon, oil is 20.34 dollars per barrel, and the CPI is 142.0
+Dec 1992. gas is 1.136 dollars per gallon, oil is 19.41 dollars per barrel, and the CPI is 141.9
+Jan 1993. gas is 1.117 dollars per gallon, oil is 19.08 dollars per barrel, and the CPI is 142.6
+Feb 1993. gas is 1.108 dollars per gallon, oil is 20.05 dollars per barrel, and the CPI is 143.1
+Mar 1993. gas is 1.098 dollars per gallon, oil is 20.35 dollars per barrel, and the CPI is 143.6
+Apr 1993. gas is 1.112 dollars per gallon, oil is 20.27 dollars per barrel, and the CPI is 144.0
+May 1993. gas is 1.129 dollars per gallon, oil is 19.94 dollars per barrel, and the CPI is 144.2
+Jun 1993. gas is 1.130 dollars per gallon, oil is 19.07 dollars per barrel, and the CPI is 144.4
+Jul 1993. gas is 1.109 dollars per gallon, oil is 17.87 dollars per barrel, and the CPI is 144.4
+Aug 1993. gas is 1.097 dollars per gallon, oil is 18.01 dollars per barrel, and the CPI is 144.8
+Sep 1993. gas is 1.085 dollars per gallon, oil is 17.51 dollars per barrel, and the CPI is 145.1
+Oct 1993. gas is 1.127 dollars per gallon, oil is 18.15 dollars per barrel, and the CPI is 145.7
+Nov 1993. gas is 1.113 dollars per gallon, oil is 16.70 dollars per barrel, and the CPI is 145.8
+Dec 1993. gas is 1.070 dollars per gallon, oil is 14.51 dollars per barrel, and the CPI is 145.8
+Jan 1994. gas is 1.043 dollars per gallon, oil is 15.00 dollars per barrel, and the CPI is 146.2
+Feb 1994. gas is 1.051 dollars per gallon, oil is 14.78 dollars per barrel, and the CPI is 146.7
+Mar 1994. gas is 1.045 dollars per gallon, oil is 14.66 dollars per barrel, and the CPI is 147.2
+Apr 1994. gas is 1.064 dollars per gallon, oil is 16.42 dollars per barrel, and the CPI is 147.4
+May 1994. gas is 1.080 dollars per gallon, oil is 17.89 dollars per barrel, and the CPI is 147.5
+Jun 1994. gas is 1.106 dollars per gallon, oil is 19.06 dollars per barrel, and the CPI is 148.0
+Jul 1994. gas is 1.136 dollars per gallon, oil is 19.66 dollars per barrel, and the CPI is 148.4
+Aug 1994. gas is 1.182 dollars per gallon, oil is 18.38 dollars per barrel, and the CPI is 149.0
+Sep 1994. gas is 1.177 dollars per gallon, oil is 17.45 dollars per barrel, and the CPI is 149.4
+Oct 1994. gas is 1.152 dollars per gallon, oil is 17.72 dollars per barrel, and the CPI is 149.5
+Nov 1994. gas is 1.163 dollars per gallon, oil is 18.07 dollars per barrel, and the CPI is 149.7
+Dec 1994. gas is 1.143 dollars per gallon, oil is 17.16 dollars per barrel, and the CPI is 149.7
+Jan 1995. gas is 1.129 dollars per gallon, oil is 18.04 dollars per barrel, and the CPI is 150.3
+Feb 1995. gas is 1.120 dollars per gallon, oil is 18.57 dollars per barrel, and the CPI is 150.9
+Mar 1995. gas is 1.115 dollars per gallon, oil is 18.54 dollars per barrel, and the CPI is 151.4
+Apr 1995. gas is 1.140 dollars per gallon, oil is 19.90 dollars per barrel, and the CPI is 151.9
+May 1995. gas is 1.200 dollars per gallon, oil is 19.74 dollars per barrel, and the CPI is 152.2
+Jun 1995. gas is 1.226 dollars per gallon, oil is 18.45 dollars per barrel, and the CPI is 152.5
+Jul 1995. gas is 1.195 dollars per gallon, oil is 17.33 dollars per barrel, and the CPI is 152.5
+Aug 1995. gas is 1.164 dollars per gallon, oil is 18.02 dollars per barrel, and the CPI is 152.9
+Sep 1995. gas is 1.148 dollars per gallon, oil is 18.23 dollars per barrel, and the CPI is 153.2
+Oct 1995. gas is 1.127 dollars per gallon, oil is 17.43 dollars per barrel, and the CPI is 153.7
+Nov 1995. gas is 1.101 dollars per gallon, oil is 17.99 dollars per barrel, and the CPI is 153.6
+Dec 1995. gas is 1.101 dollars per gallon, oil is 19.03 dollars per barrel, and the CPI is 153.5
+Jan 1996. gas is 1.129 dollars per gallon, oil is 18.86 dollars per barrel, and the CPI is 154.4
+Feb 1996. gas is 1.124 dollars per gallon, oil is 19.09 dollars per barrel, and the CPI is 154.9
+Mar 1996. gas is 1.162 dollars per gallon, oil is 21.33 dollars per barrel, and the CPI is 155.7
+Apr 1996. gas is 1.251 dollars per gallon, oil is 23.50 dollars per barrel, and the CPI is 156.3
+May 1996. gas is 1.323 dollars per gallon, oil is 21.17 dollars per barrel, and the CPI is 156.6
+Jun 1996. gas is 1.299 dollars per gallon, oil is 20.42 dollars per barrel, and the CPI is 156.7
+Jul 1996. gas is 1.272 dollars per gallon, oil is 21.30 dollars per barrel, and the CPI is 157.0
+Aug 1996. gas is 1.240 dollars per gallon, oil is 21.90 dollars per barrel, and the CPI is 157.3
+Sep 1996. gas is 1.234 dollars per gallon, oil is 23.97 dollars per barrel, and the CPI is 157.8
+Oct 1996. gas is 1.227 dollars per gallon, oil is 24.88 dollars per barrel, and the CPI is 158.3
+Nov 1996. gas is 1.250 dollars per gallon, oil is 23.71 dollars per barrel, and the CPI is 158.6
+Dec 1996. gas is 1.260 dollars per gallon, oil is 25.23 dollars per barrel, and the CPI is 158.6
+Jan 1997. gas is 1.261 dollars per gallon, oil is 25.13 dollars per barrel, and the CPI is 159.1
+Feb 1997. gas is 1.255 dollars per gallon, oil is 22.18 dollars per barrel, and the CPI is 159.6
+Mar 1997. gas is 1.235 dollars per gallon, oil is 20.97 dollars per barrel, and the CPI is 160.0
+Apr 1997. gas is 1.231 dollars per gallon, oil is 19.70 dollars per barrel, and the CPI is 160.2
+May 1997. gas is 1.226 dollars per gallon, oil is 20.82 dollars per barrel, and the CPI is 160.1
+Jun 1997. gas is 1.229 dollars per gallon, oil is 19.26 dollars per barrel, and the CPI is 160.3
+Jul 1997. gas is 1.205 dollars per gallon, oil is 19.66 dollars per barrel, and the CPI is 160.5
+Aug 1997. gas is 1.253 dollars per gallon, oil is 19.95 dollars per barrel, and the CPI is 160.8
+Sep 1997. gas is 1.277 dollars per gallon, oil is 19.80 dollars per barrel, and the CPI is 161.2
+Oct 1997. gas is 1.242 dollars per gallon, oil is 21.33 dollars per barrel, and the CPI is 161.6
+Nov 1997. gas is 1.213 dollars per gallon, oil is 20.19 dollars per barrel, and the CPI is 161.5
+Dec 1997. gas is 1.177 dollars per gallon, oil is 18.33 dollars per barrel, and the CPI is 161.3
+Jan 1998. gas is 1.131 dollars per gallon, diesel is 1.250 dollars per gallon, oil is 16.72 dollars per barrel, and the CPI is 161.6
+Feb 1998. gas is 1.082 dollars per gallon, diesel is 1.220 dollars per gallon, oil is 16.06 dollars per barrel, and the CPI is 161.9
+Mar 1998. gas is 1.041 dollars per gallon, diesel is 1.192 dollars per gallon, oil is 15.12 dollars per barrel, and the CPI is 162.2
+Apr 1998. gas is 1.052 dollars per gallon, diesel is 1.184 dollars per gallon, oil is 15.35 dollars per barrel, and the CPI is 162.5
+May 1998. gas is 1.092 dollars per gallon, diesel is 1.190 dollars per gallon, oil is 14.91 dollars per barrel, and the CPI is 162.8
+Jun 1998. gas is 1.094 dollars per gallon, diesel is 1.185 dollars per gallon, oil is 13.72 dollars per barrel, and the CPI is 163.0
+Jul 1998. gas is 1.079 dollars per gallon, diesel is 1.168 dollars per gallon, oil is 14.17 dollars per barrel, and the CPI is 163.2
+Aug 1998. gas is 1.052 dollars per gallon, diesel is 1.154 dollars per gallon, oil is 13.47 dollars per barrel, and the CPI is 163.4
+Sep 1998. gas is 1.033 dollars per gallon, diesel is 1.138 dollars per gallon, oil is 15.03 dollars per barrel, and the CPI is 163.6
+Oct 1998. gas is 1.042 dollars per gallon, diesel is 1.148 dollars per gallon, oil is 14.46 dollars per barrel, and the CPI is 164.0
+Nov 1998. gas is 1.028 dollars per gallon, diesel is 1.142 dollars per gallon, oil is 13.00 dollars per barrel, and the CPI is 164.0
+Dec 1998. gas is 0.986 dollars per gallon, diesel is 1.112 dollars per gallon, oil is 11.35 dollars per barrel, and the CPI is 163.9
+Jan 1999. gas is 0.972 dollars per gallon, diesel is 1.102 dollars per gallon, oil is 12.52 dollars per barrel, and the CPI is 164.3
+Feb 1999. gas is 0.955 dollars per gallon, diesel is 1.094 dollars per gallon, oil is 12.01 dollars per barrel, and the CPI is 164.5
+Mar 1999. gas is 0.991 dollars per gallon, diesel is 1.104 dollars per gallon, oil is 14.68 dollars per barrel, and the CPI is 165.0
+Apr 1999. gas is 1.177 dollars per gallon, diesel is 1.178 dollars per gallon, oil is 17.31 dollars per barrel, and the CPI is 166.2
+May 1999. gas is 1.178 dollars per gallon, diesel is 1.174 dollars per gallon, oil is 17.72 dollars per barrel, and the CPI is 166.2
+Jun 1999. gas is 1.148 dollars per gallon, diesel is 1.178 dollars per gallon, oil is 17.92 dollars per barrel, and the CPI is 166.2
+Jul 1999. gas is 1.189 dollars per gallon, diesel is 1.213 dollars per gallon, oil is 20.10 dollars per barrel, and the CPI is 166.7
+Aug 1999. gas is 1.255 dollars per gallon, diesel is 1.241 dollars per gallon, oil is 21.28 dollars per barrel, and the CPI is 167.1
+Sep 1999. gas is 1.280 dollars per gallon, diesel is 1.280 dollars per gallon, oil is 23.80 dollars per barrel, and the CPI is 167.9
+Oct 1999. gas is 1.274 dollars per gallon, diesel is 1.305 dollars per gallon, oil is 22.69 dollars per barrel, and the CPI is 168.2
+Nov 1999. gas is 1.264 dollars per gallon, diesel is 1.326 dollars per gallon, oil is 25.00 dollars per barrel, and the CPI is 168.3
+Dec 1999. gas is 1.298 dollars per gallon, diesel is 1.357 dollars per gallon, oil is 26.10 dollars per barrel, and the CPI is 168.3
+Jan 2000. gas is 1.301 dollars per gallon, diesel is 1.392 dollars per gallon, oil is 27.26 dollars per barrel, and the CPI is 168.8
+Feb 2000. gas is 1.369 dollars per gallon, diesel is 1.564 dollars per gallon, oil is 29.37 dollars per barrel, and the CPI is 169.8
+Mar 2000. gas is 1.541 dollars per gallon, diesel is 1.587 dollars per gallon, oil is 29.84 dollars per barrel, and the CPI is 171.2
+Apr 2000. gas is 1.506 dollars per gallon, diesel is 1.526 dollars per gallon, oil is 25.72 dollars per barrel, and the CPI is 171.3
+May 2000. gas is 1.498 dollars per gallon, diesel is 1.512 dollars per gallon, oil is 28.79 dollars per barrel, and the CPI is 171.5
+Jun 2000. gas is 1.617 dollars per gallon, diesel is 1.527 dollars per gallon, oil is 31.82 dollars per barrel, and the CPI is 172.4
+Jul 2000. gas is 1.593 dollars per gallon, diesel is 1.527 dollars per gallon, oil is 29.70 dollars per barrel, and the CPI is 172.8
+Aug 2000. gas is 1.510 dollars per gallon, diesel is 1.524 dollars per gallon, oil is 31.26 dollars per barrel, and the CPI is 172.8
+Sep 2000. gas is 1.582 dollars per gallon, diesel is 1.683 dollars per gallon, oil is 33.88 dollars per barrel, and the CPI is 173.7
+Oct 2000. gas is 1.559 dollars per gallon, diesel is 1.698 dollars per gallon, oil is 33.11 dollars per barrel, and the CPI is 174.0
+Nov 2000. gas is 1.555 dollars per gallon, diesel is 1.696 dollars per gallon, oil is 34.42 dollars per barrel, and the CPI is 174.1
+Dec 2000. gas is 1.489 dollars per gallon, diesel is 1.689 dollars per gallon, oil is 28.44 dollars per barrel, and the CPI is 174.0
+Jan 2001. gas is 1.472 dollars per gallon, diesel is 1.643 dollars per gallon, oil is 29.59 dollars per barrel, and the CPI is 175.1
+Feb 2001. gas is 1.484 dollars per gallon, diesel is 1.633 dollars per gallon, oil is 29.61 dollars per barrel, and the CPI is 175.8
+Mar 2001. gas is 1.447 dollars per gallon, diesel is 1.558 dollars per gallon, oil is 27.25 dollars per barrel, and the CPI is 176.2
+Apr 2001. gas is 1.564 dollars per gallon, diesel is 1.555 dollars per gallon, oil is 27.49 dollars per barrel, and the CPI is 176.9
+May 2001. gas is 1.729 dollars per gallon, diesel is 1.594 dollars per gallon, oil is 28.63 dollars per barrel, and the CPI is 177.7
+Jun 2001. gas is 1.640 dollars per gallon, diesel is 1.598 dollars per gallon, oil is 27.60 dollars per barrel, and the CPI is 178.0
+Jul 2001. gas is 1.482 dollars per gallon, diesel is 1.522 dollars per gallon, oil is 26.43 dollars per barrel, and the CPI is 177.5
+Aug 2001. gas is 1.427 dollars per gallon, diesel is 1.497 dollars per gallon, oil is 27.37 dollars per barrel, and the CPI is 177.5
+Sep 2001. gas is 1.531 dollars per gallon, diesel is 1.573 dollars per gallon, oil is 26.20 dollars per barrel, and the CPI is 178.3
+Oct 2001. gas is 1.362 dollars per gallon, diesel is 1.497 dollars per gallon, oil is 22.17 dollars per barrel, and the CPI is 177.7
+Nov 2001. gas is 1.263 dollars per gallon, diesel is 1.411 dollars per gallon, oil is 19.64 dollars per barrel, and the CPI is 177.4
+Dec 2001. gas is 1.131 dollars per gallon, diesel is 1.327 dollars per gallon, oil is 19.39 dollars per barrel, and the CPI is 176.7
+Jan 2002. gas is 1.139 dollars per gallon, diesel is 1.299 dollars per gallon, oil is 19.72 dollars per barrel, and the CPI is 177.1
+Feb 2002. gas is 1.130 dollars per gallon, diesel is 1.292 dollars per gallon, oil is 20.72 dollars per barrel, and the CPI is 177.8
+Mar 2002. gas is 1.241 dollars per gallon, diesel is 1.330 dollars per gallon, oil is 24.53 dollars per barrel, and the CPI is 178.8
+Apr 2002. gas is 1.407 dollars per gallon, diesel is 1.408 dollars per gallon, oil is 26.18 dollars per barrel, and the CPI is 179.8
+May 2002. gas is 1.421 dollars per gallon, diesel is 1.437 dollars per gallon, oil is 27.04 dollars per barrel, and the CPI is 179.8
+Jun 2002. gas is 1.404 dollars per gallon, diesel is 1.423 dollars per gallon, oil is 25.52 dollars per barrel, and the CPI is 179.9
+Jul 2002. gas is 1.412 dollars per gallon, diesel is 1.421 dollars per gallon, oil is 26.97 dollars per barrel, and the CPI is 180.1
+Aug 2002. gas is 1.423 dollars per gallon, diesel is 1.431 dollars per gallon, oil is 28.39 dollars per barrel, and the CPI is 180.7
+Sep 2002. gas is 1.422 dollars per gallon, diesel is 1.482 dollars per gallon, oil is 29.66 dollars per barrel, and the CPI is 181.0
+Oct 2002. gas is 1.449 dollars per gallon, diesel is 1.531 dollars per gallon, oil is 28.84 dollars per barrel, and the CPI is 181.3
+Nov 2002. gas is 1.448 dollars per gallon, diesel is 1.535 dollars per gallon, oil is 26.35 dollars per barrel, and the CPI is 181.3
+Dec 2002. gas is 1.394 dollars per gallon, diesel is 1.518 dollars per gallon, oil is 29.46 dollars per barrel, and the CPI is 180.9
+Jan 2003. gas is 1.473 dollars per gallon, diesel is 1.574 dollars per gallon, oil is 32.95 dollars per barrel, and the CPI is 181.7
+Feb 2003. gas is 1.641 dollars per gallon, diesel is 1.730 dollars per gallon, oil is 35.83 dollars per barrel, and the CPI is 183.1
+Mar 2003. gas is 1.748 dollars per gallon, diesel is 1.873 dollars per gallon, oil is 33.51 dollars per barrel, and the CPI is 184.2
+Apr 2003. gas is 1.659 dollars per gallon, diesel is 1.759 dollars per gallon, oil is 28.17 dollars per barrel, and the CPI is 183.8
+May 2003. gas is 1.542 dollars per gallon, diesel is 1.635 dollars per gallon, oil is 28.11 dollars per barrel, and the CPI is 183.5
+Jun 2003. gas is 1.514 dollars per gallon, diesel is 1.591 dollars per gallon, oil is 30.66 dollars per barrel, and the CPI is 183.7
+Jul 2003. gas is 1.524 dollars per gallon, diesel is 1.581 dollars per gallon, oil is 30.76 dollars per barrel, and the CPI is 183.9
+Aug 2003. gas is 1.628 dollars per gallon, diesel is 1.619 dollars per gallon, oil is 31.57 dollars per barrel, and the CPI is 184.6
+Sep 2003. gas is 1.728 dollars per gallon, diesel is 1.608 dollars per gallon, oil is 28.31 dollars per barrel, and the CPI is 185.2
+Oct 2003. gas is 1.603 dollars per gallon, diesel is 1.587 dollars per gallon, oil is 30.34 dollars per barrel, and the CPI is 185.0
+Nov 2003. gas is 1.535 dollars per gallon, diesel is 1.594 dollars per gallon, oil is 31.11 dollars per barrel, and the CPI is 184.5
+Dec 2003. gas is 1.494 dollars per gallon, diesel is 1.593 dollars per gallon, oil is 32.13 dollars per barrel, and the CPI is 184.3
+Jan 2004. gas is 1.592 dollars per gallon, diesel is 1.655 dollars per gallon, oil is 34.31 dollars per barrel, and the CPI is 185.2
+Feb 2004. gas is 1.672 dollars per gallon, diesel is 1.705 dollars per gallon, oil is 34.69 dollars per barrel, and the CPI is 186.2
+Mar 2004. gas is 1.766 dollars per gallon, diesel is 1.750 dollars per gallon, oil is 36.74 dollars per barrel, and the CPI is 187.4
+Apr 2004. gas is 1.833 dollars per gallon, diesel is 1.823 dollars per gallon, oil is 36.75 dollars per barrel, and the CPI is 188.0
+May 2004. gas is 2.009 dollars per gallon, diesel is 1.896 dollars per gallon, oil is 40.28 dollars per barrel, and the CPI is 189.1
+Jun 2004. gas is 2.041 dollars per gallon, diesel is 1.864 dollars per gallon, oil is 38.03 dollars per barrel, and the CPI is 189.7
+Jul 2004. gas is 1.939 dollars per gallon, diesel is 1.854 dollars per gallon, oil is 40.78 dollars per barrel, and the CPI is 189.4
+Aug 2004. gas is 1.898 dollars per gallon, diesel is 1.932 dollars per gallon, oil is 44.90 dollars per barrel, and the CPI is 189.5
+Sep 2004. gas is 1.891 dollars per gallon, diesel is 1.990 dollars per gallon, oil is 45.94 dollars per barrel, and the CPI is 189.9
+Oct 2004. gas is 2.029 dollars per gallon, diesel is 2.207 dollars per gallon, oil is 53.28 dollars per barrel, and the CPI is 190.9
+Nov 2004. gas is 2.010 dollars per gallon, diesel is 2.245 dollars per gallon, oil is 48.47 dollars per barrel, and the CPI is 191.0
+Dec 2004. gas is 1.882 dollars per gallon, diesel is 2.129 dollars per gallon, oil is 43.15 dollars per barrel, and the CPI is 190.3
+Jan 2005. gas is 1.823 dollars per gallon, diesel is 2.058 dollars per gallon, oil is 46.84 dollars per barrel, and the CPI is 190.7
+Feb 2005. gas is 1.918 dollars per gallon, diesel is 2.116 dollars per gallon, oil is 48.15 dollars per barrel, and the CPI is 191.8
+Mar 2005. gas is 2.065 dollars per gallon, diesel is 2.308 dollars per gallon, oil is 54.19 dollars per barrel, and the CPI is 193.3
+Apr 2005. gas is 2.283 dollars per gallon, diesel is 2.426 dollars per gallon, oil is 52.98 dollars per barrel, and the CPI is 194.6
+May 2005. gas is 2.216 dollars per gallon, diesel is 2.349 dollars per gallon, oil is 49.83 dollars per barrel, and the CPI is 194.4
+Jun 2005. gas is 2.176 dollars per gallon, diesel is 2.373 dollars per gallon, oil is 56.35 dollars per barrel, and the CPI is 194.5
+Jul 2005. gas is 2.316 dollars per gallon, diesel is 2.482 dollars per gallon, oil is 59.00 dollars per barrel, and the CPI is 195.4
+Aug 2005. gas is 2.506 dollars per gallon, diesel is 2.615 dollars per gallon, oil is 64.99 dollars per barrel, and the CPI is 196.4
+Sep 2005. gas is 2.927 dollars per gallon, diesel is 2.944 dollars per gallon, oil is 65.59 dollars per barrel, and the CPI is 198.8
+Oct 2005. gas is 2.785 dollars per gallon, diesel is 3.193 dollars per gallon, oil is 62.26 dollars per barrel, and the CPI is 199.2
+Nov 2005. gas is 2.343 dollars per gallon, diesel is 2.794 dollars per gallon, oil is 58.32 dollars per barrel, and the CPI is 197.6
+Dec 2005. gas is 2.186 dollars per gallon, diesel is 2.582 dollars per gallon, oil is 59.41 dollars per barrel, and the CPI is 196.8
+Jan 2006. gas is 2.315 dollars per gallon, diesel is 2.615 dollars per gallon, oil is 65.49 dollars per barrel, and the CPI is 198.3
+Feb 2006. gas is 2.310 dollars per gallon, diesel is 2.603 dollars per gallon, oil is 61.63 dollars per barrel, and the CPI is 198.7
+Mar 2006. gas is 2.401 dollars per gallon, diesel is 2.672 dollars per gallon, oil is 62.69 dollars per barrel, and the CPI is 199.8
+Apr 2006. gas is 2.757 dollars per gallon, diesel is 2.834 dollars per gallon, oil is 69.44 dollars per barrel, and the CPI is 201.5
+May 2006. gas is 2.947 dollars per gallon, diesel is 3.003 dollars per gallon, oil is 70.84 dollars per barrel, and the CPI is 202.5
+Jun 2006. gas is 2.917 dollars per gallon, diesel is 2.995 dollars per gallon, oil is 70.95 dollars per barrel, and the CPI is 202.9
+Jul 2006. gas is 2.999 dollars per gallon, diesel is 3.007 dollars per gallon, oil is 74.41 dollars per barrel, and the CPI is 203.5
+Aug 2006. gas is 2.985 dollars per gallon, diesel is 3.097 dollars per gallon, oil is 73.04 dollars per barrel, and the CPI is 203.9
+Sep 2006. gas is 2.589 dollars per gallon, diesel is 2.914 dollars per gallon, oil is 63.80 dollars per barrel, and the CPI is 202.9
+Oct 2006. gas is 2.272 dollars per gallon, diesel is 2.646 dollars per gallon, oil is 58.89 dollars per barrel, and the CPI is 201.8
+Nov 2006. gas is 2.241 dollars per gallon, diesel is 2.652 dollars per gallon, oil is 59.08 dollars per barrel, and the CPI is 201.5
+Dec 2006. gas is 2.334 dollars per gallon, diesel is 2.727 dollars per gallon, oil is 61.96 dollars per barrel, and the CPI is 201.8
+Jan 2007. gas is 2.274 dollars per gallon, diesel is 2.645 dollars per gallon, oil is 54.51 dollars per barrel, and the CPI is 202.416
+Feb 2007. gas is 2.285 dollars per gallon, diesel is 2.612 dollars per gallon, oil is 59.28 dollars per barrel, and the CPI is 203.499
+Mar 2007. gas is 2.592 dollars per gallon, diesel is 2.744 dollars per gallon, oil is 60.44 dollars per barrel, and the CPI is 205.352
+Apr 2007. gas is 2.860 dollars per gallon, diesel is 2.916 dollars per gallon, oil is 63.98 dollars per barrel, and the CPI is 206.686
+May 2007. gas is 3.130 dollars per gallon, diesel is 2.912 dollars per gallon, oil is 63.46 dollars per barrel, and the CPI is 207.949
+Jun 2007. gas is 3.052 dollars per gallon, diesel is 2.903 dollars per gallon, oil is 67.49 dollars per barrel, and the CPI is 208.352
+Jul 2007. gas is 2.961 dollars per gallon, diesel is 2.934 dollars per gallon, oil is 74.12 dollars per barrel, and the CPI is 208.299
+Aug 2007. gas is 2.782 dollars per gallon, diesel is 2.934 dollars per gallon, oil is 72.36 dollars per barrel, and the CPI is 207.917
+Sep 2007. gas is 2.789 dollars per gallon, diesel is 2.994 dollars per gallon, oil is 79.92 dollars per barrel, and the CPI is 208.490
+Oct 2007. gas is 2.793 dollars per gallon, diesel is 3.133 dollars per gallon, oil is 85.80 dollars per barrel, and the CPI is 208.936
+Nov 2007. gas is 3.069 dollars per gallon, diesel is 3.422 dollars per gallon, oil is 94.77 dollars per barrel, and the CPI is 210.177
+Dec 2007. gas is 3.020 dollars per gallon, diesel is 3.423 dollars per gallon, oil is 91.69 dollars per barrel, and the CPI is 210.036
+Jan 2008. gas is 3.047 dollars per gallon, diesel is 3.413 dollars per gallon, oil is 92.97 dollars per barrel, and the CPI is 211.080
+Feb 2008. gas is 3.033 dollars per gallon, diesel is 3.450 dollars per gallon, oil is 95.39 dollars per barrel, and the CPI is 211.693
+Mar 2008. gas is 3.258 dollars per gallon, diesel is 3.918 dollars per gallon, oil is 105.45 dollars per barrel, and the CPI is 213.528
+Apr 2008. gas is 3.441 dollars per gallon, diesel is 4.131 dollars per gallon, oil is 112.58 dollars per barrel, and the CPI is 214.823
+May 2008. gas is 3.764 dollars per gallon, diesel is 4.445 dollars per gallon, oil is 125.40 dollars per barrel, and the CPI is 216.632
+Jun 2008. gas is 4.065 dollars per gallon, diesel is 4.788 dollars per gallon, oil is 133.88 dollars per barrel, and the CPI is 218.815
+Jul 2008. gas is 4.090 dollars per gallon, diesel is 4.794 dollars per gallon, oil is 133.37 dollars per barrel, and the CPI is 219.964
+Aug 2008. gas is 3.786 dollars per gallon, diesel is 4.470 dollars per gallon, oil is 116.67 dollars per barrel, and the CPI is 219.086
+Sep 2008. gas is 3.698 dollars per gallon, diesel is 4.177 dollars per gallon, oil is 104.11 dollars per barrel, and the CPI is 218.783
+Oct 2008. gas is 3.173 dollars per gallon, diesel is 3.802 dollars per gallon, oil is 76.61 dollars per barrel, and the CPI is 216.573
+Nov 2008. gas is 2.151 dollars per gallon, diesel is 3.006 dollars per gallon, oil is 57.31 dollars per barrel, and the CPI is 212.425
+Dec 2008. gas is 1.689 dollars per gallon, diesel is 2.585 dollars per gallon, oil is 41.12 dollars per barrel, and the CPI is 210.228
+Jan 2009. gas is 1.787 dollars per gallon, diesel is 2.414 dollars per gallon, oil is 41.71 dollars per barrel, and the CPI is 211.143
+Feb 2009. gas is 1.928 dollars per gallon, diesel is 2.341 dollars per gallon, oil is 39.09 dollars per barrel, and the CPI is 212.193
+Mar 2009. gas is 1.949 dollars per gallon, diesel is 2.179 dollars per gallon, oil is 47.94 dollars per barrel, and the CPI is 212.709
+Apr 2009. gas is 2.056 dollars per gallon, diesel is 2.276 dollars per gallon, oil is 49.65 dollars per barrel, and the CPI is 213.240
+May 2009. gas is 2.265 dollars per gallon, diesel is 2.299 dollars per gallon, oil is 59.03 dollars per barrel, and the CPI is 213.856
+Jun 2009. gas is 2.631 dollars per gallon, diesel is 2.567 dollars per gallon, oil is 69.64 dollars per barrel, and the CPI is 215.693
+Jul 2009. gas is 2.543 dollars per gallon, diesel is 2.584 dollars per gallon, oil is 64.15 dollars per barrel, and the CPI is 215.351
+Aug 2009. gas is 2.627 dollars per gallon, diesel is 2.670 dollars per gallon, oil is 71.05 dollars per barrel, and the CPI is 215.834
+Sep 2009. gas is 2.574 dollars per gallon, diesel is 2.666 dollars per gallon, oil is 69.41 dollars per barrel, and the CPI is 215.969
+Oct 2009. gas is 2.561 dollars per gallon, diesel is 2.707 dollars per gallon, oil is 75.72 dollars per barrel, and the CPI is 216.177
+Nov 2009. gas is 2.660 dollars per gallon, diesel is 2.833 dollars per gallon, oil is 77.99 dollars per barrel, and the CPI is 216.330
+Dec 2009. gas is 2.621 dollars per gallon, diesel is 2.811 dollars per gallon, oil is 74.47 dollars per barrel, and the CPI is 215.949
+Jan 2010. gas is 2.731 dollars per gallon, diesel is 2.901 dollars per gallon, oil is 78.33 dollars per barrel, and the CPI is 216.687
+Feb 2010. gas is 2.659 dollars per gallon, diesel is 2.846 dollars per gallon, oil is 76.39 dollars per barrel, and the CPI is 216.741
+Mar 2010. gas is 2.780 dollars per gallon, diesel is 2.928 dollars per gallon, oil is 81.20 dollars per barrel, and the CPI is 217.631
+Apr 2010. gas is 2.858 dollars per gallon, diesel is 3.050 dollars per gallon, oil is 84.29 dollars per barrel, and the CPI is 218.009
+May 2010. gas is 2.869 dollars per gallon, diesel is 3.097 dollars per gallon, oil is 73.74 dollars per barrel, and the CPI is 218.178
+Jun 2010. gas is 2.736 dollars per gallon, diesel is 2.988 dollars per gallon, oil is 75.34 dollars per barrel, and the CPI is 217.965
+Jul 2010. gas is 2.736 dollars per gallon, diesel is 2.952 dollars per gallon, oil is 76.32 dollars per barrel, and the CPI is 218.011
+Aug 2010. gas is 2.745 dollars per gallon, diesel is 2.970 dollars per gallon, oil is 76.60 dollars per barrel, and the CPI is 218.312
+Sep 2010. gas is 2.704 dollars per gallon, diesel is 2.969 dollars per gallon, oil is 75.24 dollars per barrel, and the CPI is 218.439
+Oct 2010. gas is 2.795 dollars per gallon, diesel is 3.086 dollars per gallon, oil is 81.89 dollars per barrel, and the CPI is 218.711
+Nov 2010. gas is 2.852 dollars per gallon, diesel is 3.153 dollars per gallon, oil is 84.25 dollars per barrel, and the CPI is 218.803
+Dec 2010. gas is 2.985 dollars per gallon, diesel is 3.269 dollars per gallon, oil is 89.15 dollars per barrel, and the CPI is 219.179
+Jan 2011. gas is 3.091 dollars per gallon, diesel is 3.373 dollars per gallon, oil is 89.17 dollars per barrel, and the CPI is 220.223
+Feb 2011. gas is 3.167 dollars per gallon, diesel is 3.544 dollars per gallon, oil is 88.58 dollars per barrel, and the CPI is 221.309
+Mar 2011. gas is 3.546 dollars per gallon, diesel is 3.929 dollars per gallon, oil is 102.86 dollars per barrel, and the CPI is 223.467
+Apr 2011. gas is 3.816 dollars per gallon, diesel is 4.114 dollars per gallon, oil is 109.53 dollars per barrel, and the CPI is 224.906
+May 2011. gas is 3.933 dollars per gallon, diesel is 4.119 dollars per gallon, oil is 100.90 dollars per barrel, and the CPI is 225.964
+Jun 2011. gas is 3.702 dollars per gallon, diesel is 3.981 dollars per gallon, oil is 96.26 dollars per barrel, and the CPI is 225.722
+Jul 2011. gas is 3.654 dollars per gallon, diesel is 3.953 dollars per gallon, oil is 97.30 dollars per barrel, and the CPI is 225.922
+Aug 2011. gas is 3.630 dollars per gallon, diesel is 3.912 dollars per gallon, oil is 86.33 dollars per barrel, and the CPI is 226.545
+Sep 2011. gas is 3.612 dollars per gallon, diesel is 3.900 dollars per gallon, oil is 85.52 dollars per barrel, and the CPI is 226.889
+Oct 2011. gas is 3.468 dollars per gallon, diesel is 3.859 dollars per gallon, oil is 86.32 dollars per barrel, and the CPI is 226.421
+Nov 2011. gas is 3.423 dollars per gallon, diesel is 3.957 dollars per gallon, oil is 97.16 dollars per barrel, and the CPI is 226.230
+Dec 2011. gas is 3.278 dollars per gallon, diesel is 3.874 dollars per gallon, oil is 98.56 dollars per barrel, and the CPI is 225.672
+Jan 2012. gas is 3.399 dollars per gallon, diesel is 3.884 dollars per gallon, oil is 100.27 dollars per barrel, and the CPI is 226.665
+Feb 2012. gas is 3.572 dollars per gallon, diesel is 3.981 dollars per gallon, oil is 102.20 dollars per barrel, and the CPI is 227.663
+Mar 2012. gas is 3.868 dollars per gallon, diesel is 4.166 dollars per gallon, oil is 106.16 dollars per barrel, and the CPI is 229.392
+Apr 2012. gas is 3.927 dollars per gallon, diesel is 4.169 dollars per gallon, oil is 103.32 dollars per barrel, and the CPI is 230.085
+May 2012. gas is 3.792 dollars per gallon, diesel is 4.053 dollars per gallon, oil is 94.66 dollars per barrel, and the CPI is 229.815
+Jun 2012. gas is 3.552 dollars per gallon, diesel is 3.808 dollars per gallon, oil is 82.30 dollars per barrel, and the CPI is 229.478
+Jul 2012. gas is 3.451 dollars per gallon, diesel is 3.748 dollars per gallon, oil is 87.90 dollars per barrel, and the CPI is 229.104
+Aug 2012. gas is 3.707 dollars per gallon, diesel is 3.956 dollars per gallon, oil is 94.13 dollars per barrel, and the CPI is 230.379
+Sep 2012. gas is 3.856 dollars per gallon, diesel is 4.128 dollars per gallon, oil is 94.51 dollars per barrel, and the CPI is 231.407
+Oct 2012. gas is 3.786 dollars per gallon, diesel is 4.124 dollars per gallon, oil is 89.49 dollars per barrel, and the CPI is 231.317
+Nov 2012. gas is 3.488 dollars per gallon, diesel is 4.022 dollars per gallon, oil is 86.53 dollars per barrel, and the CPI is 230.221
+Dec 2012. gas is 3.331 dollars per gallon, diesel is 3.950 dollars per gallon, oil is 87.86 dollars per barrel, and the CPI is 229.601
+Jan 2013. gas is 3.351 dollars per gallon, diesel is 3.922 dollars per gallon, oil is 94.76 dollars per barrel, and the CPI is 230.280
+Feb 2013. gas is 3.693 dollars per gallon, diesel is 4.092 dollars per gallon, oil is 95.31 dollars per barrel, and the CPI is 232.166
+Mar 2013. gas is 3.735 dollars per gallon, diesel is 4.085 dollars per gallon, oil is 92.94 dollars per barrel, and the CPI is 232.773
+Apr 2013. gas is 3.590 dollars per gallon, diesel is 3.959 dollars per gallon, oil is 92.02 dollars per barrel, and the CPI is 232.531
+May 2013. gas is 3.623 dollars per gallon, diesel is 3.886 dollars per gallon, oil is 94.51 dollars per barrel, and the CPI is 232.945
+Jun 2013. gas is 3.633 dollars per gallon, diesel is 3.861 dollars per gallon, oil is 95.77 dollars per barrel, and the CPI is 233.504
+Jul 2013. gas is 3.628 dollars per gallon, diesel is 3.863 dollars per gallon, oil is 104.67 dollars per barrel, and the CPI is 233.596
+Aug 2013. gas is 3.600 dollars per gallon, diesel is 3.897 dollars per gallon, oil is 106.57 dollars per barrel, and the CPI is 233.877
+Sep 2013. gas is 3.556 dollars per gallon, diesel is 3.955 dollars per gallon, oil is 106.29 dollars per barrel, and the CPI is 234.149
+Oct 2013. gas is 3.375 dollars per gallon, diesel is 3.888 dollars per gallon, oil is 100.54 dollars per barrel, and the CPI is 233.546
+Nov 2013. gas is 3.251 dollars per gallon, diesel is 3.833 dollars per gallon, oil is 93.86 dollars per barrel, and the CPI is 233.069
+Dec 2013. gas is 3.277 dollars per gallon, diesel is 3.852 dollars per gallon, oil is 97.63 dollars per barrel, and the CPI is 233.049
+Jan 2014. gas is 3.320 dollars per gallon, diesel is 3.872 dollars per gallon, oil is 94.62 dollars per barrel, and the CPI is 233.916
+Feb 2014. gas is 3.364 dollars per gallon, diesel is 3.947 dollars per gallon, oil is 100.82 dollars per barrel, and the CPI is 234.781
+Mar 2014. gas is 3.532 dollars per gallon, diesel is 3.993 dollars per gallon, oil is 100.80 dollars per barrel, and the CPI is 236.293
+Apr 2014. gas is 3.659 dollars per gallon, diesel is 3.969 dollars per gallon, oil is 102.07 dollars per barrel, and the CPI is 237.072
+May 2014. gas is 3.691 dollars per gallon, diesel is 3.932 dollars per gallon, oil is 102.18 dollars per barrel, and the CPI is 237.900
+Jun 2014. gas is 3.695 dollars per gallon, diesel is 3.919 dollars per gallon, oil is 105.79 dollars per barrel, and the CPI is 238.343
+Jul 2014. gas is 3.633 dollars per gallon, diesel is 3.896 dollars per gallon, oil is 103.59 dollars per barrel, and the CPI is 238.250
+Aug 2014. gas is 3.481 dollars per gallon, diesel is 3.840 dollars per gallon, oil is 96.54 dollars per barrel, and the CPI is 237.852
+Sep 2014. gas is 3.403 dollars per gallon, diesel is 3.801 dollars per gallon, oil is 93.21 dollars per barrel, and the CPI is 238.031
+Oct 2014. gas is 3.182 dollars per gallon, diesel is 3.676 dollars per gallon, oil is 84.40 dollars per barrel, and the CPI is 237.433
+Nov 2014. gas is 2.887 dollars per gallon, diesel is 3.615 dollars per gallon, oil is 75.79 dollars per barrel, and the CPI is 236.151
+Dec 2014. gas is 2.560 dollars per gallon, diesel is 3.406 dollars per gallon, oil is 59.29 dollars per barrel, and the CPI is 234.812
+Jan 2015. gas is 2.110 dollars per gallon, diesel is 2.964 dollars per gallon, oil is 47.22 dollars per barrel, and the CPI is 233.707
+Feb 2015. gas is 2.249 dollars per gallon, diesel is 2.875 dollars per gallon, oil is 50.58 dollars per barrel, and the CPI is 234.722
+Mar 2015. gas is 2.483 dollars per gallon, diesel is 2.933 dollars per gallon, oil is 47.82 dollars per barrel, and the CPI is 236.119
+Apr 2015. gas is 2.485 dollars per gallon, diesel is 2.840 dollars per gallon, oil is 54.45 dollars per barrel, and the CPI is 236.599
+May 2015. gas is 2.775 dollars per gallon, diesel is 2.906 dollars per gallon, oil is 59.27 dollars per barrel, and the CPI is 237.805
+Jun 2015. gas is 2.832 dollars per gallon, diesel is 2.910 dollars per gallon, oil is 59.82 dollars per barrel, and the CPI is 238.638
+Jul 2015. gas is 2.832 dollars per gallon, diesel is 2.850 dollars per gallon, oil is 50.90 dollars per barrel, and the CPI is 238.654
+Aug 2015. gas is 2.679 dollars per gallon, diesel is 2.692 dollars per gallon, oil is 42.87 dollars per barrel, and the CPI is 238.316
+Sep 2015. gas is 2.394 dollars per gallon, diesel is 2.566 dollars per gallon, oil is 45.48 dollars per barrel, and the CPI is 237.945
+Oct 2015. gas is 2.289 dollars per gallon, diesel is 2.532 dollars per gallon, oil is 46.22 dollars per barrel, and the CPI is 237.838
+Nov 2015. gas is 2.185 dollars per gallon, diesel is 2.493 dollars per gallon, oil is 42.44 dollars per barrel, and the CPI is 237.336
+Dec 2015. gas is 2.060 dollars per gallon, diesel is 2.378 dollars per gallon, oil is 37.19 dollars per barrel, and the CPI is 236.525
+Jan 2016. gas is 1.967 dollars per gallon, diesel is 2.193 dollars per gallon, oil is 31.68 dollars per barrel, and the CPI is 236.916
+Feb 2016. gas is 1.767 dollars per gallon, diesel is 2.040 dollars per gallon, oil is 30.32 dollars per barrel, and the CPI is 237.111
+Mar 2016. gas is 1.958 dollars per gallon, diesel is 2.088 dollars per gallon, oil is 37.55 dollars per barrel, and the CPI is 238.132
+Apr 2016. gas is 2.134 dollars per gallon, diesel is 2.158 dollars per gallon, oil is 40.75 dollars per barrel, and the CPI is 239.261
+May 2016. gas is 2.264 dollars per gallon, diesel is 2.274 dollars per gallon, oil is 46.71 dollars per barrel, and the CPI is 240.229
+Jun 2016. gas is 2.363 dollars per gallon, diesel is 2.384 dollars per gallon, oil is 48.76 dollars per barrel, and the CPI is 241.018
+Jul 2016. gas is 2.225 dollars per gallon, diesel is 2.361 dollars per gallon, oil is 44.65 dollars per barrel, and the CPI is 240.628
+Aug 2016. gas is 2.155 dollars per gallon, diesel is 2.333 dollars per gallon, oil is 44.72 dollars per barrel, and the CPI is 240.849
+Sep 2016. gas is 2.208 dollars per gallon, diesel is 2.370 dollars per gallon, oil is 45.18 dollars per barrel, and the CPI is 241.428
+Oct 2016. gas is 2.243 dollars per gallon, diesel is 2.421 dollars per gallon, oil is 49.78 dollars per barrel, and the CPI is 241.729
+Nov 2016. gas is 2.187 dollars per gallon, diesel is 2.421 dollars per gallon, oil is 45.66 dollars per barrel, and the CPI is 241.353
+Dec 2016. gas is 2.230 dollars per gallon, diesel is 2.456 dollars per gallon, oil is 51.97 dollars per barrel, and the CPI is 241.432
+Jan 2017. gas is 2.351 dollars per gallon, diesel is 2.547 dollars per gallon, oil is 52.50 dollars per barrel, and the CPI is 242.839
+Feb 2017. gas is 2.299 dollars per gallon, diesel is 2.537 dollars per gallon, oil is 53.47 dollars per barrel, and the CPI is 243.603
+Mar 2017. gas is 2.323 dollars per gallon, diesel is 2.541 dollars per gallon, oil is 49.33 dollars per barrel, and the CPI is 243.801
+Apr 2017. gas is 2.418 dollars per gallon, diesel is 2.548 dollars per gallon, oil is 51.06 dollars per barrel, and the CPI is 244.524
+May 2017. gas is 2.386 dollars per gallon, diesel is 2.537 dollars per gallon, oil is 48.48 dollars per barrel, and the CPI is 244.733
+Jun 2017. gas is 2.337 dollars per gallon, diesel is 2.516 dollars per gallon, oil is 45.18 dollars per barrel, and the CPI is 244.955
+Jul 2017. gas is 2.281 dollars per gallon, diesel is 2.477 dollars per gallon, oil is 46.63 dollars per barrel, and the CPI is 244.786
+Aug 2017. gas is 2.374 dollars per gallon, diesel is 2.544 dollars per gallon, oil is 48.04 dollars per barrel, and the CPI is 245.519
+Sep 2017. gas is 2.630 dollars per gallon, diesel is 2.742 dollars per gallon, oil is 49.82 dollars per barrel, and the CPI is 246.819
+Oct 2017. gas is 2.484 dollars per gallon, diesel is 2.761 dollars per gallon, oil is 51.58 dollars per barrel, and the CPI is 246.663
+Nov 2017. gas is 2.548 dollars per gallon, diesel is 2.873 dollars per gallon, oil is 56.64 dollars per barrel, and the CPI is 246.669
+Dec 2017. gas is 2.459 dollars per gallon, diesel is 2.886 dollars per gallon, oil is 57.88 dollars per barrel, and the CPI is 246.524
+Jan 2018. gas is 2.539 dollars per gallon, diesel is 2.965 dollars per gallon, oil is 63.70 dollars per barrel, and the CPI is 247.867
+Feb 2018. gas is 2.575 dollars per gallon, diesel is 3.007 dollars per gallon, oil is 62.23 dollars per barrel, and the CPI is 248.991
+Mar 2018. gas is 2.572 dollars per gallon, diesel is 2.973 dollars per gallon, oil is 62.73 dollars per barrel, and the CPI is 249.554
+Apr 2018. gas is 2.737 dollars per gallon, diesel is 3.051 dollars per gallon, oil is 66.25 dollars per barrel, and the CPI is 250.546
+May 2018. gas is 2.907 dollars per gallon, diesel is 3.197 dollars per gallon, oil is 69.98 dollars per barrel, and the CPI is 251.588
+Jun 2018. gas is 2.914 dollars per gallon, diesel is 3.245 dollars per gallon, oil is 67.87 dollars per barrel, and the CPI is 251.989
+Jul 2018. gas is 2.873 dollars per gallon, diesel is 3.226 dollars per gallon, oil is 70.98 dollars per barrel, and the CPI is 252.006
+Aug 2018. gas is 2.862 dollars per gallon, diesel is 3.211 dollars per gallon, oil is 68.06 dollars per barrel, and the CPI is 252.146
+Sep 2018. gas is 2.873 dollars per gallon, diesel is 3.243 dollars per gallon, oil is 70.23 dollars per barrel, and the CPI is 252.439
+Oct 2018. gas is 2.887 dollars per gallon, diesel is 3.335 dollars per gallon, oil is 70.75 dollars per barrel, and the CPI is 252.885
+Nov 2018. gas is 2.671 dollars per gallon, diesel is 3.292 dollars per gallon, oil is 56.96 dollars per barrel, and the CPI is 252.038
+Dec 2018. gas is 2.414 dollars per gallon, diesel is 3.155 dollars per gallon, oil is 49.52 dollars per barrel, and the CPI is 251.233
+Jan 2019. gas is 2.289 dollars per gallon, diesel is 3.015 dollars per gallon, oil is 51.38 dollars per barrel, and the CPI is 251.712
+Feb 2019. gas is 2.353 dollars per gallon, diesel is 2.985 dollars per gallon, oil is 54.95 dollars per barrel, and the CPI is 252.776
+Mar 2019. gas is 2.564 dollars per gallon, diesel is 3.063 dollars per gallon, oil is 58.15 dollars per barrel, and the CPI is 254.202
+Apr 2019. gas is 2.835 dollars per gallon, diesel is 3.129 dollars per gallon, oil is 63.86 dollars per barrel, and the CPI is 255.548
+May 2019. gas is 2.901 dollars per gallon, diesel is 3.189 dollars per gallon, oil is 60.83 dollars per barrel, and the CPI is 256.092
+Jun 2019. gas is 2.752 dollars per gallon, diesel is 3.104 dollars per gallon, oil is 54.66 dollars per barrel, and the CPI is 256.143
+Jul 2019. gas is 2.776 dollars per gallon, diesel is 3.078 dollars per gallon, oil is 57.35 dollars per barrel, and the CPI is 256.571
+Aug 2019. gas is 2.655 dollars per gallon, diesel is 3.030 dollars per gallon, oil is 54.81 dollars per barrel, and the CPI is 256.558
+Sep 2019. gas is 2.630 dollars per gallon, diesel is 3.033 dollars per gallon, oil is 56.95 dollars per barrel, and the CPI is 256.759
+Oct 2019. gas is 2.673 dollars per gallon, diesel is 3.086 dollars per gallon, oil is 53.96 dollars per barrel, and the CPI is 257.346
+Nov 2019. gas is 2.620 dollars per gallon, diesel is 3.090 dollars per gallon, oil is 57.03 dollars per barrel, and the CPI is 257.208
+Dec 2019. gas is 2.587 dollars per gallon, diesel is 3.089 dollars per gallon, oil is 59.88 dollars per barrel, and the CPI is 256.974
+Jan 2020. gas is 2.567 dollars per gallon, diesel is 3.078 dollars per gallon, oil is 57.52 dollars per barrel, and the CPI is 257.971
+Feb 2020. gas is 2.465 dollars per gallon, diesel is 2.980 dollars per gallon, oil is 50.54 dollars per barrel, and the CPI is 258.678
+Mar 2020. gas is 2.267 dollars per gallon, diesel is 2.818 dollars per gallon, oil is 29.21 dollars per barrel, and the CPI is 258.115
+Apr 2020. gas is 1.876 dollars per gallon, diesel is 2.605 dollars per gallon, oil is 16.55 dollars per barrel, and the CPI is 256.389
+May 2020. gas is 1.879 dollars per gallon, diesel is 2.515 dollars per gallon, oil is 28.56 dollars per barrel, and the CPI is 256.394
+Jun 2020. gas is 2.076 dollars per gallon, diesel is 2.508 dollars per gallon, oil is 38.31 dollars per barrel, and the CPI is 257.797
+Jul 2020. gas is 2.176 dollars per gallon, diesel is 2.514 dollars per gallon, oil is 40.71 dollars per barrel, and the CPI is 259.101
+Aug 2020. gas is 2.177 dollars per gallon, diesel is 2.503 dollars per gallon, oil is 42.34 dollars per barrel, and the CPI is 259.918
+Sep 2020. gas is 2.193 dollars per gallon, diesel is 2.496 dollars per gallon, oil is 39.63 dollars per barrel, and the CPI is 260.280
+Oct 2020. gas is 2.159 dollars per gallon, diesel is 2.460 dollars per gallon, oil is 39.40 dollars per barrel, and the CPI is 260.388
+Nov 2020. gas is 2.090 dollars per gallon, diesel is 2.441 dollars per gallon, oil is 40.94 dollars per barrel, and the CPI is 260.229
+Dec 2020. gas is 2.168 dollars per gallon, diesel is 2.543 dollars per gallon, oil is 47.02 dollars per barrel, and the CPI is 260.474
+Jan 2021. gas is 2.326 dollars per gallon, diesel is 2.661 dollars per gallon, oil is 52.00 dollars per barrel, and the CPI is 261.582
+Feb 2021. gas is 2.496 dollars per gallon, diesel is 2.802 dollars per gallon, oil is 59.04 dollars per barrel, and the CPI is 263.014
+Mar 2021. gas is 2.791 dollars per gallon, diesel is 3.076 dollars per gallon, oil is 62.33 dollars per barrel, and the CPI is 264.877
+Apr 2021. gas is 2.839 dollars per gallon, diesel is 3.126 dollars per gallon, oil is 61.72 dollars per barrel, and the CPI is 267.054
+May 2021. gas is 2.972 dollars per gallon, diesel is 3.200 dollars per gallon, oil is 65.17 dollars per barrel, and the CPI is 269.195
+Jun 2021. gas is 3.154 dollars per gallon, diesel is 3.272 dollars per gallon, oil is 71.38 dollars per barrel, and the CPI is 271.696
+Jul 2021. gas is 3.233 dollars per gallon, diesel is 3.324 dollars per gallon, oil is 72.49 dollars per barrel, and the CPI is 273.003
+Aug 2021. gas is 3.255 dollars per gallon, diesel is 3.353 dollars per gallon, oil is 67.73 dollars per barrel, and the CPI is 273.567
+Sep 2021. gas is 3.265 dollars per gallon, diesel is 3.366 dollars per gallon, oil is 71.65 dollars per barrel, and the CPI is 274.310
+Oct 2021. gas is 3.385 dollars per gallon, diesel is 3.550 dollars per gallon, oil is 81.48 dollars per barrel, and the CPI is 276.589
+Nov 2021. gas is 3.482 dollars per gallon, diesel is 3.695 dollars per gallon, oil is 79.15 dollars per barrel, and the CPI is 277.948
+Dec 2021. gas is 3.408 dollars per gallon, diesel is 3.661 dollars per gallon, oil is 71.71 dollars per barrel, and the CPI is 278.802
+Jan 2022. gas is 3.413 dollars per gallon, diesel is 3.675 dollars per gallon, oil is 83.22 dollars per barrel, and the CPI is 281.148
+Feb 2022. gas is 3.592 dollars per gallon, diesel is 3.899 dollars per gallon, oil is 91.64 dollars per barrel, and the CPI is 283.716
+Mar 2022. gas is 4.312 dollars per gallon, diesel is 4.818 dollars per gallon, oil is 108.50 dollars per barrel, and the CPI is 287.504
+Apr 2022. gas is 4.271 dollars per gallon, diesel is 5.119 dollars per gallon, oil is 101.78 dollars per barrel, and the CPI is 289.109
+May 2022. gas is 4.604 dollars per gallon, diesel is 5.517 dollars per gallon, oil is 109.55 dollars per barrel, and the CPI is 292.296
+Jun 2022. gas is 5.058 dollars per gallon, diesel is 5.758 dollars per gallon, oil is 114.84 dollars per barrel, and the CPI is 296.311
+Jul 2022. gas is 4.667 dollars per gallon, diesel is 5.637 dollars per gallon, oil is 101.62 dollars per barrel, and the CPI is 296.276
+Aug 2022. gas is 4.101 dollars per gallon, diesel is 5.165 dollars per gallon, oil is 93.67 dollars per barrel, and the CPI is 296.171
+Sep 2022. gas is 3.881 dollars per gallon, diesel is 5.046 dollars per gallon, oil is 84.26 dollars per barrel, and the CPI is 296.808
+Oct 2022. gas is 4.016 dollars per gallon, diesel is 5.232 dollars per gallon, oil is 87.55 dollars per barrel, and the CPI is 298.012
+Nov 2022. gas is 3.853 dollars per gallon, diesel is 5.349 dollars per gallon, oil is 84.37 dollars per barrel, and the CPI is 297.711
+Dec 2022. gas is 3.356 dollars per gallon, diesel is 4.913 dollars per gallon, oil is 76.44 dollars per barrel, and the CPI is 296.797
+Jan 2023. gas is 3.452 dollars per gallon, diesel is 4.684 dollars per gallon, oil is 78.12 dollars per barrel, and the CPI is 299.170
+Feb 2023. gas is 3.514 dollars per gallon, diesel is 4.587 dollars per gallon, oil is 76.83 dollars per barrel, and the CPI is 300.840
+Mar 2023. gas is 3.551 dollars per gallon, diesel is 4.359 dollars per gallon, oil is 73.28 dollars per barrel, and the CPI is 301.836
+Apr 2023. gas is 3.735 dollars per gallon, diesel is 4.215 dollars per gallon, oil is 79.45 dollars per barrel, and the CPI is 303.363
+May 2023. gas is 3.685 dollars per gallon, diesel is 4.074 dollars per gallon, oil is 71.58 dollars per barrel, and the CPI is 304.127
+Jun 2023. gas is 3.712 dollars per gallon, diesel is 3.941 dollars per gallon, oil is 70.25 dollars per barrel, and the CPI is 305.109
+Jul 2023. gas is 3.732 dollars per gallon, diesel is 3.910 dollars per gallon, oil is 76.07 dollars per barrel, and the CPI is 305.691
+Aug 2023. gas is 3.955 dollars per gallon, diesel is 4.357 dollars per gallon, oil is 81.39 dollars per barrel, and the CPI is 307.026
+Sep 2023. gas is 3.988 dollars per gallon, diesel is 4.617 dollars per gallon, oil is 89.43 dollars per barrel, and the CPI is 307.789
+Oct 2023. gas is 3.782 dollars per gallon, diesel is 4.566 dollars per gallon, oil is 85.64 dollars per barrel, and the CPI is 307.671
+Nov 2023. gas is 3.500 dollars per gallon, diesel is 4.397 dollars per gallon, oil is 77.69 dollars per barrel, and the CPI is 307.051
+Dec 2023. gas is 3.289 dollars per gallon, diesel is 4.133 dollars per gallon, oil is 71.90 dollars per barrel, and the CPI is 306.746
+Jan 2024. gas is 3.221 dollars per gallon, diesel is 3.975 dollars per gallon, oil is 74.15 dollars per barrel, and the CPI is 308.417
+Feb 2024. gas is 3.359 dollars per gallon, diesel is 4.077 dollars per gallon, oil is 77.25 dollars per barrel, and the CPI is 310.326
+Mar 2024. gas is 3.581 dollars per gallon, diesel is 4.085 dollars per gallon, oil is 81.28 dollars per barrel, and the CPI is 312.332
+Apr 2024. gas is 3.776 dollars per gallon, diesel is 4.074 dollars per gallon, oil is 85.35 dollars per barrel, and the CPI is 313.548
+May 2024. gas is 3.755 dollars per gallon, diesel is 3.943 dollars per gallon, oil is 80.02 dollars per barrel, and the CPI is 314.069
+Jun 2024. gas is 3.601 dollars per gallon, diesel is 3.831 dollars per gallon, oil is 79.77 dollars per barrel, and the CPI is 314.175
+Jul 2024. gas is 3.622 dollars per gallon, diesel is 3.860 dollars per gallon, oil is 81.80 dollars per barrel, and the CPI is 314.540
+Aug 2024. gas is 3.521 dollars per gallon, diesel is 3.773 dollars per gallon, oil is 76.68 dollars per barrel, and the CPI is 314.796
+Sep 2024. gas is 3.344 dollars per gallon, diesel is 3.640 dollars per gallon, oil is 70.24 dollars per barrel, and the CPI is 315.301
+Oct 2024. gas is 3.279 dollars per gallon, diesel is 3.620 dollars per gallon, oil is 71.99 dollars per barrel, and the CPI is 315.664
+Nov 2024. gas is 3.181 dollars per gallon, diesel is 3.549 dollars per gallon, oil is 69.95 dollars per barrel, and the CPI is 315.493
+Dec 2024. gas is 3.145 dollars per gallon, diesel is 3.522 dollars per gallon, oil is 70.12 dollars per barrel, and the CPI is 315.605
+Jan 2025. gas is 3.211 dollars per gallon, diesel is 3.605 dollars per gallon, oil is 75.74 dollars per barrel, and the CPI is 317.671
+Feb 2025. gas is 3.261 dollars per gallon, diesel is 3.665 dollars per gallon, oil is 71.53 dollars per barrel, and the CPI is 319.082
+Mar 2025. gas is 3.232 dollars per gallon, diesel is 3.616 dollars per gallon, oil is 68.24 dollars per barrel, and the CPI is 319.799
+Apr 2025. gas is 3.330 dollars per gallon, diesel is 3.590 dollars per gallon, oil is 63.54 dollars per barrel, and the CPI is 320.795
+May 2025. gas is 3.306 dollars per gallon, diesel is 3.538 dollars per gallon, oil is 62.17 dollars per barrel, and the CPI is 321.465
+Jun 2025. gas is 3.306 dollars per gallon, diesel is 3.578 dollars per gallon, oil is 68.17 dollars per barrel, and the CPI is 322.561
+Jul 2025. gas is 3.285 dollars per gallon, diesel is 3.746 dollars per gallon, oil is 68.39 dollars per barrel, and the CPI is 323.048
+Aug 2025. gas is 3.295 dollars per gallon, diesel is 3.726 dollars per gallon, oil is 64.86 dollars per barrel, and the CPI is 323.976
+Sep 2025. gas is 3.339 dollars per gallon, diesel is 3.730 dollars per gallon, oil is 63.96 dollars per barrel, and the CPI is 324.800
+Oct 2025. gas is 3.239 dollars per gallon, oil is 60.89 dollars per barrel, and the CPI was not published that month
+Nov 2025. gas is 3.228 dollars per gallon, diesel is 3.911 dollars per gallon, oil is 60.06 dollars per barrel, and the CPI is 324.122
+Dec 2025. gas is 3.050 dollars per gallon, diesel is 3.771 dollars per gallon, oil is 57.97 dollars per barrel, and the CPI is 324.054
+Jan 2026. gas is 2.961 dollars per gallon, diesel is 3.610 dollars per gallon, oil is 60.04 dollars per barrel, and the CPI is 325.252
+Feb 2026. gas is 3.065 dollars per gallon, diesel is 3.746 dollars per gallon, oil is 64.51 dollars per barrel, and the CPI is 326.785
+Mar 2026. gas is 3.843 dollars per gallon, diesel is 4.919 dollars per gallon, oil is 91.38 dollars per barrel, and the CPI is 330.213
+Apr 2026. gas is 4.263 dollars per gallon, diesel is 5.707 dollars per gallon, oil is 100.32 dollars per barrel, and the CPI is 333.020
+May 2026. gas is 4.651 dollars per gallon, diesel is 5.780 dollars per gallon, oil is 102.13 dollars per barrel, and the CPI is 335.123
+Jun 2026. gas is 4.195 dollars per gallon, diesel is 5.322 dollars per gallon, oil is 84.81 dollars per barrel, and the CPI is 333.952
+Jul 2026. gas is 4.094 dollars per gallon, diesel is 5.077 dollars per gallon, oil is 80.46 dollars per barrel, and the CPI is 333.918
+Aug 2026. gas is 4.200 dollars per gallon, diesel is 5.547 dollars per gallon, oil is 83.90 dollars per barrel, and the CPI is 334.980
+Sep 2026. gas is 4.482 dollars per gallon, diesel is 6.331 dollars per gallon, oil is 97.31 dollars per barrel, and the CPI is 336.940
+Oct 2026. gas is 4.454 dollars per gallon, diesel is 6.496 dollars per gallon, oil is 102.07 dollars per barrel, and the CPI is 337.511
